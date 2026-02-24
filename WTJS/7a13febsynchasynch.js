@@ -202,7 +202,7 @@ console.log("end");
 */
 
 //callback ex
-
+/*
 function greet(name){
   console.log("hello "+name)
 }
@@ -490,3 +490,25 @@ What is Promise?
 
 How many states?
 👉 Pending, Fulfilled, Rejected.*/
+
+
+
+
+
+/////////////////RESTAURANT///////////////////////
+
+
+function orderfood(callback){
+  console.log("Ordering food");//ye chalega pehle 
+
+  setTimeout(() => {
+    console.log("Food is ready");///fir ye chalgea 3s ke baad fir ye call krega eatfood ko 
+    callback();
+  }, 3000);
+}
+
+function eatfood(){
+  console.log("Eating food");   //finally ye chalega 
+}
+
+orderfood(eatfood);
